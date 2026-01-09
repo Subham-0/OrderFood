@@ -1,0 +1,154 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+#header-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ff7777;
+  padding: 0px 10%;
+}
+#links {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  width: 100%;
+  justify-content: space-around;
+}
+#links li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#links a {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bolder;
+  font-size: 25px;
+  text-decoration: none;
+  letter-spacing: 5px;
+  color: black;
+}
+#links a img {
+  height: 40px;
+}
+
+.content {
+  display: flex;
+  background: #e6ff94;
+background: linear-gradient(90deg, rgba(230, 255, 148, 1) 0%, rgba(197, 197, 253, 1) 98%, rgba(196, 196, 255, 1) 100%);
+}
+.content-box {
+  
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.content-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.content-inside-box {
+  
+  height: 65%;
+  width: 100%;
+ padding-left: 90px;
+  
+}
+#content-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+h1 {
+  color: black;
+  font-size: 60px;
+  text-transform: uppercase;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: 8px;
+}
+#content-text p {
+  color: rgb(0, 0, 0);
+  font-family: sans-serif;
+  font-size: 21px;
+  font-weight: 100;
+  word-spacing: 2px;
+  line-height: 28px;
+  padding-right: 10px;
+}
+#content-text button {
+  background-color: #ff7777;
+  width: 40%;
+  height: 50px;
+  color: white;
+  font-size: 15px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  border: none;
+  outline: none;
+}
+
+#img-box {
+
+  display: flex;
+ 
+  gap: 25px;
+  height: 100%;
+ padding-right: 30px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 49%;
+  width: 50%;
+}
+.right {
+  height: 100%;
+}
+.left img {
+  object-fit: cover;
+}
+
+#card {
+  height: 60%;
+  width: 80%;
+  background-color: #ff7777;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 30px;
+  margin: 12% 0;
+}
+#card-click img {
+  height: 30px;
+  width: 30px;
+}
+#card-click {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#card p{
+    text-transform: uppercase;
+  font-family: sans-serif;
+  
+}
+#card-click a{
+    font-family: sans-serif;
+     text-decoration: none;
+     color: black;
+}
+.reduce-padding{
+    padding-left: 20px;
+}
+

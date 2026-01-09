@@ -39,16 +39,19 @@
 .content {
   display: flex;
   background: #e6ff94;
-background: linear-gradient(90deg, rgba(230, 255, 148, 1) 0%, rgba(197, 197, 253, 1) 98%, rgba(196, 196, 255, 1) 100%);
+  background: linear-gradient(
+    90deg,
+    rgba(230, 255, 148, 1) 0%,
+    rgba(197, 197, 253, 1) 98%,
+    rgba(196, 196, 255, 1) 100%
+  );
 }
 .content-box {
-  
   width: 50%;
   height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  
 }
 .content-box img {
   width: 100%;
@@ -56,11 +59,9 @@ background: linear-gradient(90deg, rgba(230, 255, 148, 1) 0%, rgba(197, 197, 253
   object-fit: cover;
 }
 .content-inside-box {
-  
   height: 65%;
   width: 100%;
- padding-left: 90px;
-  
+  padding-left: 90px;
 }
 #content-text {
   display: flex;
@@ -97,12 +98,11 @@ h1 {
 }
 
 #img-box {
-
   display: flex;
- 
+
   gap: 25px;
   height: 100%;
- padding-right: 30px;
+  padding-right: 30px;
 }
 
 .left {
@@ -138,17 +138,137 @@ h1 {
   align-items: center;
   gap: 10px;
 }
-#card p{
-    text-transform: uppercase;
+#card p {
+  text-transform: uppercase;
   font-family: sans-serif;
-  
 }
-#card-click a{
-    font-family: sans-serif;
-     text-decoration: none;
-     color: black;
+#card-click a {
+  font-family: sans-serif;
+  text-decoration: none;
+  color: black;
 }
-.reduce-padding{
-    padding-left: 20px;
+.reduce-padding {
+  padding-left: 20px;
 }
 
+@media (max-width: 1200px) {
+  #links a {
+    font-size: 20px;
+    letter-spacing: 2px;
+  }
+  #links a img {
+    height: 30px;
+  }
+  h1 {
+    font-size: 48px;
+    letter-spacing: 5px;
+  }
+
+  #content-text p {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .content-inside-box {
+    padding-left: 50px;
+  }
+}
+
+@media (max-width: 900px) {
+  #links a {
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+  #links a img {
+    height: 20px;
+  }
+  .content {
+    flex-direction: column;
+  }
+
+  .content-box {
+    width: 100%;
+    height: auto;
+  }
+
+  .content-box img {
+    height: 400px;
+  }
+
+  .content-inside-box {
+    padding: 40px;
+    height: auto;
+  }
+  #img-box {
+    padding-right: 0px;
+  }
+  .left img {
+    height: 195px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  #links {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+@media (max-width: 600px) {
+  #header-box {
+    padding: 10px;
+  }
+  #links {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 3px;
+  }
+
+  #links a {
+    font-size: 10px;
+    letter-spacing: 0px;
+  }
+  #links a img {
+    height: 15px;
+  }
+
+  h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+  }
+
+  #content-text p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #content-text button {
+    width: 100%;
+  }
+
+  #img-box {
+    flex-direction: column;
+    padding-right: 0;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+    height: auto;
+  }
+
+  .left img,
+  .right img {
+    height: 200px;
+  }
+
+  #card {
+    width: 100%;
+    margin: 20px 0;
+  }
+
+  .reduce-padding {
+    padding-left: 0;
+  }
+}
